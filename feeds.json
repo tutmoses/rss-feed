@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "Radix Week in Review: The First Council Election",
+      "link": "https://radix.wiki/blog/week-in-review-2026-11-29",
+      "description": "Radix DAO opened its first council election, the wallet added shared accounts, and an account took the ILIS DAO with stake its own code let it invent.",
+      "date": "Sun, 29 Nov 2026 00:00:00 GMT",
+      "dateObj": "2026-11-29T00:00:00+00:00",
+      "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+The+First+Council+Election&description=Radix+DAO+opened+its+first+council+election%2C+the+wallet+added+shared+accounts%2C+and+an+account+took+the+ILIS+DAO+with+stake+its+own+code+let+it+invent.&tagPath=blog",
+      "source": "RADIX.wiki Blog"
+    },
+    {
       "title": "Radix Week in Review: The Android Wallet Fix",
       "link": "https://radix.wiki/blog/week-in-review-2026-11-22",
       "description": "Radix Wallet for Android fixed a seed-phrase flaw, holders voted on the Permanent RAC candidate list, and 1.37bn $XRD from the OTC sale was staked.",
@@ -178,15 +187,6 @@
       "date": "Sun, 26 Jul 2026 00:00:00 GMT",
       "dateObj": "2026-07-26T00:00:00+00:00",
       "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+Hyperscale+Answers+the+Sharding+Questions&description=Hyperscale%27s+design+was+set+against+the+standard+list+of+sharding+problems+and+answered+point+by+point%2C+and+the+Foundation+put+the+DAO+about+a+month&tagPath=blog",
-      "source": "RADIX.wiki Blog"
-    },
-    {
-      "title": "Radix Week in Review: The Consensus Work Is Nearly Done",
-      "link": "https://radix.wiki/blog/week-in-review-2026-07-19",
-      "description": "The consensus half of the Rust rebuild is essentially built and formally verified, and after a week of worry, candidates began standing for the",
-      "date": "Sun, 19 Jul 2026 00:00:00 GMT",
-      "dateObj": "2026-07-19T00:00:00+00:00",
-      "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+The+Consensus+Work+Is+Nearly+Done&description=The+consensus+half+of+the+Rust+rebuild+is+essentially+built+and+formally+verified%2C+and+after+a+week+of+worry%2C+candidates+began+standing+for+the&tagPath=blog",
       "source": "RADIX.wiki Blog"
     },
     {
@@ -1657,5 +1657,5 @@
       "source": "Ociswap"
     }
   ],
-  "updated": "2026-11-29T08:00:58.661273"
+  "updated": "2026-11-29T17:14:02.973997"
 }
