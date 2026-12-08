@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "Latest News",
+      "link": "https://radix.wiki/news",
+      "description": "Radix news the wiki tracks: conditions that hold today, such as open votes and exchange status, then the 20 latest events, each with its source.",
+      "date": "Tue, 08 Dec 2026 18:03:11 GMT",
+      "dateObj": "2026-12-08T18:03:11+00:00",
+      "image": "https://radix.wiki/og?title=Latest+News&description=Radix+news+the+wiki+tracks%3A+conditions+that+hold+today%2C+such+as+open+votes+and+exchange+status%2C+then+the+20+latest+events%2C+each+with+its+source.&tagPath=blog",
+      "source": "RADIX.wiki Blog"
+    },
+    {
       "title": "Radix Week in Review: The Permanent RAC Is Elected",
       "link": "https://radix.wiki/blog/week-in-review-2026-12-06",
       "description": "Holders elected the Radix DAO's first council and backed Gateway v2 for mainnet, and a dormant lending protocol was emptied against 6 $XRD.",
@@ -178,15 +187,6 @@
       "date": "Sun, 09 Aug 2026 00:00:00 GMT",
       "dateObj": "2026-08-09T00:00:00+00:00",
       "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+Milestone+1+Done%2C+and+the+New+Engine+Goes+Public&description=The+Rust+rebuild+finished+its+first+milestone%2C+the+execution+engine+that+sits+on+top+of+it+became+public+code%2C+and+Scrypto+survives+the+change.&tagPath=blog",
-      "source": "RADIX.wiki Blog"
-    },
-    {
-      "title": "Radix Week in Review: Hyperscale Gets Its Own Virtual Machine",
-      "link": "https://radix.wiki/blog/week-in-review-2026-08-02",
-      "description": "A sharded Radix network now runs in a browser tab, and Hyperscale will get a purpose-built virtual machine rather than reusing the Radix Engine.",
-      "date": "Sun, 02 Aug 2026 00:00:00 GMT",
-      "dateObj": "2026-08-02T00:00:00+00:00",
-      "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+Hyperscale+Gets+Its+Own+Virtual+Machine&description=A+sharded+Radix+network+now+runs+in+a+browser+tab%2C+and+Hyperscale+will+get+a+purpose-built+virtual+machine+rather+than+reusing+the+Radix+Engine.&tagPath=blog",
       "source": "RADIX.wiki Blog"
     },
     {
@@ -1657,5 +1657,5 @@
       "source": "Ociswap"
     }
   ],
-  "updated": "2026-12-08T08:45:40.127704"
+  "updated": "2026-12-08T20:58:11.050650"
 }
