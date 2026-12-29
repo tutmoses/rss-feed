@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "title": "Radix Week in Review: Foton Opens on the Test Network",
+      "link": "https://radix.wiki/blog/week-in-review-2026-12-27",
+      "description": "Foton opened its NFT marketplace on Stokenet, an AI model went live inside a mainnet contract, and holders declined a vote on radixdlt.com.",
+      "date": "Sun, 27 Dec 2026 00:00:00 GMT",
+      "dateObj": "2026-12-27T00:00:00+00:00",
+      "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+Foton+Opens+on+the+Test+Network&description=Foton+opened+its+NFT+marketplace+on+Stokenet%2C+an+AI+model+went+live+inside+a+mainnet+contract%2C+and+holders+declined+a+vote+on+radixdlt.com.&tagPath=blog",
+      "source": "RADIX.wiki Blog"
+    },
+    {
       "title": "Radix Week in Review: The Foundation Starts Its Handover",
       "link": "https://radix.wiki/blog/week-in-review-2026-12-20",
       "description": "The Radix Foundation began handing its code and infrastructure to the DAO, whose 2,551m $XRD waits on a third party, and two dApps were drained.",
@@ -178,15 +187,6 @@
       "date": "Sun, 23 Aug 2026 00:00:00 GMT",
       "dateObj": "2026-08-23T00:00:00+00:00",
       "image": "https://radix.wiki/og?title=Radix+Week+in+Review%3A+CaviarNine+Leaves%2C+and+Its+Contracts+Stay+Live&description=The+largest+builder+on+Radix+is+winding+down+but+leaving+its+code+running%2C+and+a+validator+changed+hands+in+a+single+transaction+that+could+not&tagPath=blog",
-      "source": "RADIX.wiki Blog"
-    },
-    {
-      "title": "Radix Week in Review",
-      "link": "https://radix.wiki/blog/week-in-review",
-      "description": "Every Radix Week in Review, and a record of what the ecosystem said would happen, each claim scored against the ledger or its source when its date",
-      "date": "Tue, 18 Aug 2026 19:37:22 GMT",
-      "dateObj": "2026-08-18T19:37:22+00:00",
-      "image": "https://radix.wiki/og?title=Radix+Week+in+Review&description=Every+Radix+Week+in+Review%2C+and+a+record+of+what+the+ecosystem+said+would+happen%2C+each+claim+scored+against+the+ledger+or+its+source+when+its+date&tagPath=blog",
       "source": "RADIX.wiki Blog"
     },
     {
@@ -1657,5 +1657,5 @@
       "source": "Ociswap"
     }
   ],
-  "updated": "2026-12-28T19:30:21.861642"
+  "updated": "2026-12-29T02:38:38.969140"
 }
